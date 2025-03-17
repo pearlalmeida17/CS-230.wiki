@@ -52,6 +52,7 @@ By integrating these safeguards, ElderEase enhances data security, prevents cybe
 
 ***
 ##OKR 2 Ensure Ethical and Secure AI assistance:
+
 ***
 ### C1 Objective and Key Result:
 Elder Ease will achieve a 90% customer satisfaction rate by the end of the 1st year through the use of feedback surveys, routine updates, and providing 24/7 customer support. The stakeholders would be the elderly users and their families, caregivers, and healthcare providers, Elder Ease as a company, as well as certain organizations and sectors of the government. The primary customer for Elder Ease would be elderly individuals who typically live alone or with minimal caregiver support. The assistant would be designed so that it is simple to use and interact with as the patients may struggle with using computers. The AI assistants can benefit the elderly by providing companionship and health monitoring. The customers' families would also be stakeholders as well as it helps ease the burden of caregiving and gives them some peace of mind. The customers are likely to be middle to higher-income families who can afford an AI robot. Some could also be provided to lower-income families through insurance companies or government agencies that could help pay the cost of Elder Ease for customers to help reduce hospital visits. Healthcare workers would also benefit from this system as they can use Elder Ease’s data to monitor their patients and give them real-time insights. This would lower manual checkups and improve efficiency by making it easier to manage multiple patients. Some other organizations or institutions that would benefit from this are assisted living facilities, nursing homes, and hospitals. They can integrate Elder Ease into their systems for patient monitoring which will take the burden of constant supervision off their shoulders. Elder Ease as a company is invested in reaching this OKR as it will be a sign of success in many ways. 
@@ -75,6 +76,8 @@ Some safeguards that we would use to avoid the ethical issues that can arise fro
 
 ***
 ##OKR 3: Social Engagement to Reduce Loneliness:
+
+***
 
 ### C1 Objective and Key Result:
 
@@ -144,9 +147,11 @@ How will effectiveness be measured?
 AI response audits and user satisfaction surveys
 
 ***
-##OKR 4: Increase functionality and reliability of health tracking and remainders.
+#OKR 4: Increase functionality and reliability of health tracking and remainders.
 
-### C1 C1 Objective and Key Result:
+***
+
+### C1 Objective and Key Result:
 Objective: Enhance the general health tracking and reminder experience for Elder Ease users.
 Key Result: Elder Ease will elevate the performance of health tracking and reminders by adding new features like tracking sleep patterns, and heart rate.  It also aims to achieve a 95% accuracy for medication notification and launch a successful family alert system.
 
