@@ -24,7 +24,7 @@ To make ElderEase an engaging and reliable companion, we must have something mor
 # C. Strategy with Ethical Impact and Ethical Safeguards
 
 ***
-##OKR 1: Ensure a 90% Customer Satisfaction Rate
+##  OKR 1: Ensure a 90% Customer Satisfaction Rate
 
 ***
 ### C1 Objective and Key Result:
@@ -51,7 +51,7 @@ Role-Based Access Control (RBAC) ensures that individuals only access informatio
 By integrating these safeguards, ElderEase enhances data security, prevents cyber threats, and ensures compliance with strict healthcare regulations such as HIPAA and GDPR.
 
 ***
-##OKR 2 Ensure Ethical and Secure AI assistance:
+## OKR 2 Ensure Ethical and Secure AI assistance:
 
 ***
 ### C1 Objective and Key Result:
@@ -75,7 +75,7 @@ Some ethical issues that can arise from our OKR are issues in collecting insuffi
 Some safeguards that we would use to avoid the ethical issues that can arise from conducting the survey are sending the survey to all customers trying to increase user participation for all groups, and having ethical experts review the survey and process we are taking to ensure no rules are broken. We would first look for ethical experts who are experienced in the medical industry as well as in surveys and have them work with us in creating the survey and procedure to run the survey. We would find these experts by researching ethical experts in the fields mentioned and also by looking at other medical companies and seeing which ethics experts they use. Another safeguard we can use to combat skewed data is making sure that all customers receive the survey. We will do this by sending the survey out in multiple avenues such as email, text message, and mail. We will also encourage all groups to participate and break up the data by demographics so that we hear from all groups. We will have the ethics experts make these groups and have them help us determine if something is biased or not. To encourage user participation, we will also send out written reminders with copies of the survey to increase the number of people completing the survey [2]. We will also have the ethics committee work with us on this stage and essentially have them every step of the way to ensure an ethical and fair survey is conducted. We will measure the effectiveness of these safeguards by not utilizing them in the first four months then using them for the rest and comparing the data collected.
 
 ***
-##OKR 3: Social Engagement to Reduce Loneliness:
+## OKR 3: Social Engagement to Reduce Loneliness:
 
 ***
 
@@ -147,7 +147,7 @@ How will effectiveness be measured?
 AI response audits and user satisfaction surveys
 
 ***
-#OKR 4: Increase functionality and reliability of health tracking and remainders.
+## OKR 4: Increase functionality and reliability of health tracking and remainders.
 
 ***
 
