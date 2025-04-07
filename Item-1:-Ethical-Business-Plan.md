@@ -26,7 +26,7 @@ To make ElderEase an engaging and reliable companion, we must have something mor
 # C. Strategy with Ethical Impact and Ethical Safeguards
 
 ***
-##  OKR 1: Ensure a 90% Customer Satisfaction Rate
+##  OKR 1: Ensure Ethical and Secure AI assistance:
 
 ***
 ### 1.C.1.1 OKR 1 Objective and Key Result:
@@ -53,13 +53,13 @@ Role-Based Access Control (RBAC) ensures that individuals only access informatio
 By integrating these safeguards, ElderEase enhances data security, prevents cyber threats, and ensures compliance with strict healthcare regulations such as HIPAA and GDPR.
 
 ***
-## OKR 2 Ensure Ethical and Secure AI assistance:
+## OKR 2 : Ensure a 90% Customer Satisfaction Rate:
 
 ***
 ### 1.C.2.1 OKR 2 Objective and Key Result:
 Elder Ease will achieve a 90% customer satisfaction rate by the end of the 1st year through the use of feedback surveys, routine updates, and providing 24/7 customer support. The stakeholders would be the elderly users and their families, caregivers, and healthcare providers, Elder Ease as a company, as well as certain organizations and sectors of the government. The primary customer for Elder Ease would be elderly individuals who typically live alone or with minimal caregiver support. The assistant would be designed so that it is simple to use and interact with as the patients may struggle with using computers. The AI assistants can benefit the elderly by providing companionship and health monitoring. The customers' families would also be stakeholders as well as it helps ease the burden of caregiving and gives them some peace of mind. The customers are likely to be middle to higher-income families who can afford an AI robot. Some could also be provided to lower-income families through insurance companies or government agencies that could help pay the cost of Elder Ease for customers to help reduce hospital visits. Healthcare workers would also benefit from this system as they can use Elder Ease’s data to monitor their patients and give them real-time insights. This would lower manual checkups and improve efficiency by making it easier to manage multiple patients. Some other organizations or institutions that would benefit from this are assisted living facilities, nursing homes, and hospitals. They can integrate Elder Ease into their systems for patient monitoring which will take the burden of constant supervision off their shoulders. Elder Ease as a company is invested in reaching this OKR as it will be a sign of success in many ways. 
 
-### 1.C.2.1 OKR 2 Metric(s) with Experiment(s):
+### 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 To reach our goal of 90% customer satisfaction by the end of the first year we will achieve this by creating customer surveys that will be sent out monthly. The point of the survey is to see how the customer feels about the product, how they feel about specific features and any improvements they would like to see. To measure the overall customer satisfaction we will ask them to specifically rate their satisfaction at the end from 0-100 and take the average to measure our goal. We will take the final average of just the 12th survey which marks a year.
 Survey:
 How did you learn about Elder Ease?
