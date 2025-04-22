@@ -19,3 +19,7 @@ https://www.onelogin.com/learn/what-is-mfa. [Accessed: Mar. 02, 2025].
 [1c-be60-d123-eda06bddf661](https://support.microsoft.com/en-us/topic/what-is-multifactor-authentication-e5e39437-121c-be60-d123-eda06bddf661). [Accessed: Mar. 02, 2025].
 
 [7] National Institute of Standards and Technology (NIST), “Guide to Attribute-Based Access Control (ABAC) Definition and Considerations,” 2019. [Online]. Available:  https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-162.pdf. [Accessed: Mar. 02, 2025].
+
+[8] MJ Carlson, J Blustein, N Fiorentino, F Prestianni, “Socioeconomic status and dissatisfaction among HMO enrollees” PubMed, https://pubmed.ncbi.nlm.nih.gov/10800977/ , 2000. 
+
+[9] D A Asch, M K Jedrziewski, N A Christakis, “Response rates to mail surveys published in medical journals” PubMed, https://pubmed.ncbi.nlm.nih.gov/9368521/ , 1997. 
