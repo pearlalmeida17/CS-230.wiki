@@ -10,6 +10,7 @@ We will achieve this by having easy-to-understand user manuals and onboarding. T
 Our AI systems must behave ethically, avoiding bias, profiling, or decisions beyond their intended scope. Our AI will be trained on diverse datasets and regularly audited. There will also be human oversight for critical decisions. We will provide continuous improvement to eliminate algorithmic bias. We will work with industry experts to ensure that our AI is the best that it can be. 
 
 **3. Accountability and Continuous Improvement:**
+
 We take full responsibility for our technology and are committed to learning from failures and evolving ethically. We will publicly report serious issues or system failures that occur to ensure that users are informed of these issues. We will have a rapid response to user feedback to ensure that we are meeting their needs. We will also utilize an internal review board for ethical oversight.
 
 
