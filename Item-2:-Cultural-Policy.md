@@ -12,6 +12,8 @@ But with our great passion, comes great vulnerability. We fear complacency that 
 
 Our motivation comes from staying grounded in our values, committed to building, and to always put people first. That’s the culture we strive to protect every day.
 
+***
+
 # 2C. Summary
 * Compassionate
 * Dignity-focused
