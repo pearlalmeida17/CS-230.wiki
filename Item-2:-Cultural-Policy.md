@@ -1,6 +1,8 @@
-#2A Core Values
+# 2A. Core Values
 At Elder Ease, our core values reflect our desire to provide elderly people with security, compassionate care through the advent of AI-powered solutions. Our goal is to be a platform of trust for the elderly as well as their families on their wellness. 
 Here at Elder Ease, Privacy and data protection are one of our top priorities. We realize that the information about sensitive health information that Elder Ease provides is important to seniors and their families. Thus, we encrypt our data with robust encryption, anonymize our data, and strictly adhere to privacy regulations when uploading our data. Another core value that we follow is transparency because our users should know how our AI works, especially when it comes to health alarms, medication reminders, or family alerts. The older audience will also have equal access to shoot completely offline, or have monetary restrictions through Elder Ease’s offline-capable features and partnerships with social workers. Our AI system development focused on improving emotional well-being so seniors could maintain independence at home while enhancing their ability to socially interact with others
+
+***
 
 
 # 2B. Motivation
