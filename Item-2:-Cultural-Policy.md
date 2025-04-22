@@ -20,3 +20,4 @@ Our motivation comes from staying grounded in our values, committed to building,
 * Trust
 * Transparent
 * Empathetic
+* Innovative 
