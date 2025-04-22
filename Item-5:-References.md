@@ -1,0 +1,21 @@
+# References
+[1] Guardian News & Media, “The Cambridge Analytica Files,” 2018. [Online]. Available: 
+https://www.theguardian.com/news/series/cambridge-analytica-files. [Accessed: Feb. 23, 
+2025].
+
+[2] British Broadcasting Corporation (BBC), “Facebook and Cambridge Analytica: What 
+happened and the fallout,” 2019. [Online]. Available: 
+https://www.bbc.com/news/technology-49313703. [Accessed: Feb. 23, 2025].
+
+[3] European Union General Data Protection Regulation (GDPR), 2018. [Online]. Available: https://gdpr-info.eu/. [Accessed: Feb. 23, 2025].
+
+[4] National Institute of Standards and Technology (NIST), “Advanced Encryption Standard (AES),” 2001. [Online]. Available: https://csrc.nist.gov/publications/detail/fips/197/final. [Accessed: Mar. 02, 2025].
+
+[5] OneLogin, “What is Multi-Factor Authentication (MFA)?,” [Online]. Available: 
+https://www.onelogin.com/learn/what-is-mfa. [Accessed: Mar. 02, 2025].
+
+[6]  Microsoft, “What is Multi-Factor Authentication?” [Online]. Available: 
+[https://support.microsoft.com/en-us/topic/what-is-multifactor-authentication-e5e39437-12](https://support.microsoft.com/en-us/topic/what-is-multifactor-authentication-e5e39437-121c-be60-d123-eda06bddf661)
+[1c-be60-d123-eda06bddf661](https://support.microsoft.com/en-us/topic/what-is-multifactor-authentication-e5e39437-121c-be60-d123-eda06bddf661). [Accessed: Mar. 02, 2025].
+
+[7] National Institute of Standards and Technology (NIST), “Guide to Attribute-Based Access Control (ABAC) Definition and Considerations,” 2019. [Online]. Available:  https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-162.pdf. [Accessed: Mar. 02, 2025].
