@@ -4,3 +4,10 @@ At Elder Ease, we are motivated by a deep love for dignity, empathy, and innovat
 But with our great passion, comes great vulnerability. We fear complacency that allows problems to persist because “things have always been done this way”. We fear having a company culture where our employees feel unheard or undervalued, where diverse perspectives are missed. We fear losing sight of the people we aim to serve in the first place – the elderly and their support systems.
 
 Our motivation comes from staying grounded in our values, committed to building, and to always put people first. That’s the culture we strive to protect every day.
+
+# C. Summary
+* Compassionate
+* Dignity-focused
+* Trust
+* Transparent
+* Empathetic
