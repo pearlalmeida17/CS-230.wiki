@@ -23,3 +23,20 @@ https://www.onelogin.com/learn/what-is-mfa. [Accessed: Mar. 02, 2025].
 [8] MJ Carlson, J Blustein, N Fiorentino, F Prestianni, “Socioeconomic status and dissatisfaction among HMO enrollees” PubMed, https://pubmed.ncbi.nlm.nih.gov/10800977/ , 2000. 
 
 [9] D A Asch, M K Jedrziewski, N A Christakis, “Response rates to mail surveys published in medical journals” PubMed, https://pubmed.ncbi.nlm.nih.gov/9368521/ , 1997. 
+
+[10] HITRUST Alliance, “AI Hub,” HITRUST, 2024. [Online]. Available: https://hitrustalliance.net/ai-hub. [Accessed: 10-Mar-2025].
+
+[11] Cedars-Sinai, “Pursuing the Ethics of Artificial Intelligence in Healthcare,” Cedars-Sinai Newsroom, 2024. [Online]. Available: https://www.cedars-sinai.org/newsroom/pursuing-the-ethics-of-artificial-intelligence-in-healthcare. [Accessed: 10-Mar-2025].
+
+[12] Google Analytics, “Google Analytics for Feature Tracking,” Google, 2024. [Online]. Available: https://analytics.google.com. [Accessed: 10-Mar-2025].
+
+[13] Mixpanel, “Product Analytics,” Mixpanel, 2024. [Online]. Available: https://mixpanel.com. [Accessed: 10-Mar-2025].
+
+[14] SurveyMonkey, “Survey Tools for Evaluating Satisfaction,” SurveyMonkey, 2024. [Online]. Available: https://www.surveymonkey.com. [Accessed: 10-Mar-2025].
+
+[15] UserTesting, “Usability Testing for Immediate Feedback,” UserTesting.com, 2024. [Online]. Available: https://www.usertesting.com. [Accessed: 10-Mar-2025].
+
+[16] GDPR, “General Data Protection Regulation Compliance,” European Commission, 2024. [Online]. Available: https://gdpr.eu. [Accessed: 10-Mar-2025]
+
+[17] HIPAA, “Health Insurance Portability and Accountability Act,” U.S. Department of Health & Human Services, 2024. [Online]. Available: https://www.hhs.gov/hipaa. [Accessed: 10-Mar-2025].
+
