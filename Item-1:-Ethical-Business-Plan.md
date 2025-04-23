@@ -168,26 +168,26 @@ Key Result: Elder Ease will elevate the performance of health tracking and remin
 To improve Elder Ease's AI-powered elder care OKR, we will track key metrics and perform planned experiments to enhance the family alert system, health tracking features, and medication reminders.
 Improve Medication Notification Accuracy (Target: 95%)
  Metric: Percentage of accurate notifications (correct time, dosage, and acknowledgement).
- Key Experiment: Monitor 500 users' notifications over four weeks using adherence records and acknowledgement timestamps. Conduct in-app surveys to identify common errors and improve the system based on feedback.
+ Key Experiment: Monitor 500 users' notifications over four weeks using adherence records and acknowledgement timestamps. Conduct in-app surveys to identify common errors and improve the system based on feedback.[2]
 
 
 Launch Family Alert System with a 90% Adoption Rate
  Metric: Percentage of active users who enable the alert system within three months.
- Key Experiment: Track activation rates from 1,000 users and conduct A/B testing with different onboarding strategies like gamification and tutorials. If adoption is low, use surveys to improve onboarding.
+ Key Experiment: Track activation rates from 1,000 users and conduct A/B testing with different onboarding strategies like gamification and tutorials. If adoption is low, use surveys to improve onboarding.[3][4]
 
 
 Increase User Satisfaction with Health Tracking Features by 20%
  Metric: Average satisfaction score from post-update surveys.
- Key Experiment: Conduct usability tests to identify issues with functionality and navigation. Perform surveys on accuracy, usability, and user preferences. Implement improvements based on feedback and reassess satisfaction next quarter.
+ Key Experiment: Conduct usability tests to identify issues with functionality and navigation. Perform surveys on accuracy, usability, and user preferences. Implement improvements based on feedback and reassess satisfaction next quarter.[5][6]
 
 
 Additional Experiments for Insights:
-Drop-Off Rate Analysis: Use analytics and heatmaps to identify points where users disengage with tracking or reminders.
+Drop-Off Rate Analysis: Use analytics and heatmaps to identify points where users disengage with tracking or reminders.[4]
 Reliability Stress Tests: Simulate high loads to assess system performance in real-world conditions.
 Tools for Implementation:
-Analytics Tools: Google Analytics or Mixpanel for feature tracking.
-Survey Tools: SurveyMonkey or Typeform for satisfaction evaluation.
-Usability Testing Tools: UserTesting.com or Lookback.io for immediate feedback.
+Analytics Tools: Google Analytics [3] or Mixpanel for feature tracking [4].
+Survey Tools: SurveyMonkey [5] or Typeform for satisfaction evaluation.
+Usability Testing Tools: UserTesting.com [6] or Lookback.io for immediate feedback.
 By continuously measuring these metrics and refining features based on insights, Elder Ease will enhance its caregiving services for elders and their families.
 
 ### 1.C.4.3 OKR 4 Ethical Impact(s)/Issues(s):
@@ -196,7 +196,7 @@ Elder Ease's AI-powered senior care system faces ethical concerns regarding priv
 Key Concerns: Privacy risks include potential data breaches exposing sensitive health information. Transparency issues may arise if users cannot understand how AI decisions are made, reducing trust. Additionally, seniors in low-income or rural areas may struggle to access Elder Ease due to limited internet or devices.
 
 ### 1.C.4.4 OKR 4 Ethical Safeguards
-Safeguards: To address these concerns, Elder Ease will implement data anonymization, encryption, and a dynamic consent dashboard to enhance privacy. Explainable AI (XAI) will provide clear explanations for alerts and recommendations, supported by trained customer service representatives. To promote accessibility, Elder Ease will provide subsidized devices and offline-capable technology, ensuring services reach underserved populations.
+Safeguards: To address these concerns, Elder Ease will implement data anonymization, encryption, and a dynamic consent dashboard to enhance privacy.[1][7][8] Explainable AI (XAI) will provide clear explanations for alerts and recommendations, supported by trained customer service representatives [2]. To promote accessibility, Elder Ease will provide subsidized devices and offline-capable technology, ensuring services reach underserved populations.
 
 
 
