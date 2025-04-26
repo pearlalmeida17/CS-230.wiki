@@ -40,3 +40,6 @@ https://www.onelogin.com/learn/what-is-mfa. [Accessed: Mar. 02, 2025].
 
 [17] HIPAA, “Health Insurance Portability and Accountability Act,” U.S. Department of Health & Human Services, 2024. [Online]. Available: https://www.hhs.gov/hipaa. [Accessed: 10-Mar-2025].
 
+[18] J. Vincent, “Twitter taught Microsoft’s AI chatbot to be a racist jerk in less than a day,” The Verge, Mar. 24, 2016. [Online]. Available: https://www.theverge.com/2016/3/24/11297050/tay-microsoft-chatbot-racist.
+
+[19] J. Vincent, “Amazon’s Alexa recordings are reportedly reviewed by thousands of workers,” The Verge, Apr. 10, 2019. [Online]. Available: https://www.theverge.com/2019/4/10/18304520/amazon-alexa-voice-recordings-review-listen-private-accidental-activation. 
