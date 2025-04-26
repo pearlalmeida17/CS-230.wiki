@@ -129,7 +129,7 @@ Evaluation: If satisfaction falls below 85%, implement feedback-driven improveme
 
 ### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s):
 As ElderEase aims to enhance social engagement for elderly users, several ethical issues arise, especially regarding privacy and data security. One major issue involves the gathering and storing of personal information, including conversation logs, video calls, and AI-driven social interactions. Inappropriate handling of this data could allow third parties to take advantage of it, violating users' privacy and causing potential emotional distress for users.
-Similar ethical issues are shown in the real world. To prevent violations of ethics, ElderEase's AI social companion must make sure that user interactions are not saved or used without explicit, informed consent. Algorithmic bias is another potential ethical dilemma. If ElderEase’s AI fails to accommodate diverse cultural and personal preferences, some users may feel alienated or misunderstood. This issue was observed in Microsoft’s chatbot, Tay, which learned inappropriate language patterns due to biased training data [1]. To reduce these dangers, ElderEase has to thoroughly test its AI with a variety of user groups. Finally, there is the ethical concern of excessive reliance on AI for companionship. While ElderEase can help reduce loneliness, it can not replace human interaction entirely.
+Similar ethical issues are shown in the real world. To prevent violations of ethics, ElderEase's AI social companion must make sure that user interactions are not saved or used without explicit, informed consent. Algorithmic bias is another potential ethical dilemma. If ElderEase’s AI fails to accommodate diverse cultural and personal preferences, some users may feel alienated or misunderstood. This issue was observed in Microsoft’s chatbot, Tay, which learned inappropriate language patterns due to biased training data [18]. To reduce these dangers, ElderEase has to thoroughly test its AI with a variety of user groups. Finally, there is the ethical concern of excessive reliance on AI for companionship. While ElderEase can help reduce loneliness, it can not replace human interaction entirely.
 
 ### 1.C.3.4 OKR 3 Ethical Safeguards
 To reduce the ethical risks associated with ElderEase’s AI-powered social engagement features, we propose several safeguards that address privacy concerns, bias in AI interactions, and ethical caregiving practices. 
@@ -143,7 +143,7 @@ Who is involved in designing this safeguard?
 Privacy and cybersecurity experts
 How will effectiveness be measured?
 A user feedback survey and security audits
-Supporting References: [2]
+Supporting References: [19]
 
 AI Bias Mitigation: Inclusive Training Data & Regular Audits
 ElderEase’s AI-driven social engagement features must be inclusive and unbiased to provide meaningful interactions for elderly users. To ensure fairness: 
@@ -197,13 +197,3 @@ Key Concerns: Privacy risks include potential data breaches exposing sensitive h
 
 ### 1.C.4.4 OKR 4 Ethical Safeguards
 Safeguards: To address these concerns, Elder Ease will implement data anonymization, encryption, and a dynamic consent dashboard to enhance privacy.[10][16][17] Explainable AI (XAI) will provide clear explanations for alerts and recommendations, supported by trained customer service representatives [11]. To promote accessibility, Elder Ease will provide subsidized devices and offline-capable technology, ensuring services reach underserved populations.
-
-
-
-
-
-
-
-
-
-
